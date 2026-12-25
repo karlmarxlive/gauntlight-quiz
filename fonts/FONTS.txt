@@ -1,0 +1,4 @@
+Cormorant Garamond © Catharsis Fonts, SIL Open Font License 1.1.
+Cormorant SC © Catharsis Fonts, SIL Open Font License 1.1.
+Marck Script © Denis Masharov, SIL Open Font License 1.1.
+License text: OFL-Cormorant.txt (same license for all three).
